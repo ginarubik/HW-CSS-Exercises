@@ -1,0 +1,28 @@
+.sziv {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    background: red;
+    transform: rotate(45deg);
+    margin: 100px;
+}
+
+.sziv::before,
+.sziv::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: red;
+    border-radius: 50%;
+}
+
+.sziv::before {
+    top: -50px;
+    left: 0;
+}
+
+.sziv::after {
+    left: -50px;
+    top: 0;
+}

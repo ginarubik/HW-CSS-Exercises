@@ -1,0 +1,12 @@
+.villogo {
+    width: 400px;
+    height: 200px;
+    animation: szinvaltas 2s infinite;
+}
+
+@keyframes szinvaltas {
+    0% { background: green; }
+    33%{background: white; }
+    66% { background: orangered; }
+    100% { background: green; }
+}

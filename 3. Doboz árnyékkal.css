@@ -1,0 +1,6 @@
+.doboz {
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    box-shadow: 8px -8px 36px 36px rgb(61, 176, 205);
+}

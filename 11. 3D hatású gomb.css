@@ -1,0 +1,14 @@
+.gomb3d {
+    padding: 15px 25px;
+    background: royalblue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 6px 0 darkblue;
+    cursor: pointer;
+}
+
+.gomb3d:active {
+    transform: translateY(6px);
+    box-shadow: none;
+}

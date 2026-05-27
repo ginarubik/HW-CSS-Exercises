@@ -1,0 +1,5 @@
+.gradient {
+    width: 300px;
+    height: 150px;
+    background: linear-gradient(to right, purple, pink);
+}

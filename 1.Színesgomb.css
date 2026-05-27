@@ -1,0 +1,11 @@
+.gomb {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.gomb:hover {
+    background-color: green;
+}

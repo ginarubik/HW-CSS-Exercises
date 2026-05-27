@@ -1,0 +1,37 @@
+<@&1438121153401983044> 
+itt vannak a css-sel megdolható feldatok
+1, Színes gomb
+Feladat: Készíts egy gombot, ami piros színű, fehér betűszínnel, és ha ráviszed az egeret, zöld lesz!
+
+2, Kerek kép
+Feladat: Helyezz el egy képet, aminek a széleit kerekítsd le úgy, hogy kör alakú legyen!
+
+3, Doboz árnyékkal
+Feladat: Hozz létre egy div-et, ami 200px széles, 100px magas, világoskék háttérszíne van, és van alatta egy szép árnyék!
+
+4, Mozgó gomb
+Feladat: Készíts egy gombot, ami ha fölé viszed az egeret, egy kicsit megemelkedik!
+
+5, Flexbox középre
+Feladat: Készíts egy dobozt, amiben a szöveg vízszintesen és függőlegesen is középen van!
+
+6, Rejtőzködő szöveg
+Feladat: Készíts egy szöveget, ami alapból nem látszik, de ha fölé viszed az egeret, előbukkan!
+
+7, Villogó doboz
+Feladat: Hozz létre egy dobozt, ami folyamatosan váltogatja a színét!
+
+8, Ugráló gomb
+Feladat: Készíts egy gombot, ami folyamatosan ugrál fel és le!
+
+9, Színátmenetes háttér
+Feladat: Készíts egy dobozt, aminek a háttérszíne szép színátmenetes (gradiens)!
+
+10, Szív alakú doboz (kihívás!)
+Feladat: Hozz létre egy CSS segítségével kirajzolt szívecskét!
+
+11, 3D hatású gomb
+Feladat: Készíts egy olyan gombot, ami úgy néz ki, mintha kiemelkedne az oldalból!
+
+12, Csillagok éjszakája (háttér animáció)
+Feladat: Készíts egy éjszakai égboltot, amin a csillagok villognak!

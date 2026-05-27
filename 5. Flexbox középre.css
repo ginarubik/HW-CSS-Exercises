@@ -1,0 +1,10 @@
+.kozepre {
+    width: 500px;
+    height: 500px;
+    background: lightgray;
+
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}

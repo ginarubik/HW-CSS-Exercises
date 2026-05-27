@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+}
+
+.eg {
+    width: 100vw;
+    height: 100vh;
+    background: black;
+    position: relative;
+}
+
+.csillag {
+    width: 5px;
+    height: 5px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    animation: villogas 1s infinite alternate;
+}
+
+.csillag:nth-child(1) {
+    top: 100px;
+    left: 200px;
+}
+
+.csillag:nth-child(2) {
+    top: 300px;
+    left: 500px;
+}
+
+.csillag:nth-child(3) {
+    top: 150px;
+    left: 800px;
+
+}
+
+.csillag:nth-child(4) {
+    top: 200px;
+    left: 400px;
+
+}
+@keyframes villogas {
+    from {
+        opacity: 0.2;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

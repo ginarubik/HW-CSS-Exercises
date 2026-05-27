@@ -1,0 +1,14 @@
+.ugralo {
+    padding: 10px 20px;
+    animation: ugral 1s infinite;
+}
+
+@keyframes ugral {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}

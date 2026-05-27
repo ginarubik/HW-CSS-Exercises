@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+
+.doboz {
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.rejtett-szoveg {
+    opacity: 0; /* Láthatatlan */
+    transition: opacity 0.5s ease; /* Finom megjelenés */
+}
+
+.doboz:hover .rejtett-szoveg {
+    opacity: 1; /* Megjelenik hoverkor */
+}

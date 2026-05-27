@@ -1,0 +1,8 @@
+.mozgo-gomb {
+    padding: 10px 20px;
+    transition: transform 0.3s;
+}
+
+.mozgo-gomb:hover {
+    transform: translateY(-5px);
+}
